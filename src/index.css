@@ -66,6 +66,39 @@ a {
   color: #f44336;
 }
 
+/* Favorites */
+.favorite-button {
+  margin-left: auto;
+  align-self: flex-start;
+  padding: 0.25rem 0.5rem;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #f5c518;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.favorite-button:hover {
+  background: #1c1f26;
+}
+
+.favorites-toggle {
+  flex-shrink: 0;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #1c1f26;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.favorites-toggle[aria-pressed='true'] {
+  color: #f5c518;
+}
+
 /* Top Controls */
 .top-controls {
   display: flex;
